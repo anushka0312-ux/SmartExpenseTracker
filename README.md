@@ -40,7 +40,7 @@ python -m pytest
 
 ## Project Structure
 
-```
+```text
 SmartExpenseTracker/
 ├── src/
 ├── tests/
