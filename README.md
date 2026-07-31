@@ -2,17 +2,18 @@
 
 ## Overview
 
-A REST API built using FastAPI to manage personal expenses.
+A REST API built using **FastAPI** to manage personal expenses.
 
 ## Features
 
-- Create Expense
-- Get All Expenses
-- Get Expense by ID
+- Add Expense
+- View All Expenses
+- View Expense by ID
 - Update Expense
 - Delete Expense
-- Filter Expenses
-- Expense Summary
+- Filter Expenses by Category
+- Expense Summary (Overall and Category-wise)
+- Interactive Swagger Documentation
 
 ## Installation
 
@@ -26,14 +27,25 @@ pip install -r requirements.txt
 uvicorn src.main:app --reload
 ```
 
-Open:
+The API will be available at:
 
-```
-http://127.0.0.1:8000/docs
-```
+- http://127.0.0.1:8000
+- Swagger UI: http://127.0.0.1:8000/docs
 
 ## Run Tests
 
 ```bash
 python -m pytest
+```
+
+## Project Structure
+
+```
+SmartExpenseTracker/
+├── src/
+├── tests/
+├── README.md
+├── AI_NOTES.md
+├── requirements.txt
+└── pytest.ini
 ```
